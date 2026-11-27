@@ -1,6 +1,6 @@
 # Early Game All Items Merchant - Mod Internals & ID Registry
 
-Technical breakdown and reserved ID/flag registry for **Early Game All Items Merchant** (**Free v2.0** and **Balanced v1.2.2**) on Sekiro PC 1.06. Useful for mod mergers, tool authors, and anyone studying how the mod works under the hood.
+Technical breakdown and reserved ID/flag registry for **[Early Game All Items Merchant](https://www.nexusmods.com/sekiro/mods/2819)** (**Free v2.0** and **Balanced v1.2.2**) on Sekiro PC 1.06. Useful for mod mergers, tool authors, and anyone studying how the mod works under the hood.
 
 For general Sekiro 1.06 modding notes, see [README.md](./README.md).
 

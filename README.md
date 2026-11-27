@@ -393,6 +393,8 @@ menu.msgbnd.dcx (19 FMGs):
 
 ---
 
-## Companion Mod Internals
+## Companion Internals & Reference Mods
 
-- [Early Game All Items Merchant (Free v2.0 & Balanced v1.2.2) - Internals & Reserved ID Registry](./EARLY_GAME_MERCHANT_INTERNALS.md)
+- [Early Game All Items Merchant - Internals & Reserved ID Registry](./EARLY_GAME_MERCHANT_INTERNALS.md) ([Nexus Mods](https://www.nexusmods.com/sekiro/mods/2819)) - working implementation of the Portable Charm (`TalkESD` across 9 maps), arithmetic progress counters, early Fujioka spawn, outfit auto-repair, and progression-gated shops.
+- [Sekiro Mod Merger](https://www.nexusmods.com/sekiro/mods/2975) - 3-way vanilla-diff merger for `gameparam`, `FMG`, `EMEVD`, and `TalkESD` conflicts.
+- [Deflect or Die](https://www.nexusmods.com/sekiro/mods/2968) - working example of `EquipParamWeapon` JustGuard/Guard separation, `RoleParam` passive `SpEffectParam` hooks, and Lightning Reversal handling.
